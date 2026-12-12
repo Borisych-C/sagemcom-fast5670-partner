@@ -1,0 +1,26 @@
+[Unit]
+Description=Home IPv6 connectivity to Home Assistant over MQTT
+After=network.target
+
+[Service]
+Type=exec
+EnvironmentFile=/etc/ha-ipv6-monitor.conf
+ExecStart=/usr/local/bin/ha-ipv6-monitor
+Restart=always
+RestartSec=10s
+DynamicUser=yes
+NoNewPrivileges=yes
+CapabilityBoundingSet=
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+ProtectKernelTunables=yes
+ProtectControlGroups=yes
+ProtectKernelModules=yes
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+LockPersonality=yes
+MemoryDenyWriteExecute=yes
+Nice=5
+
+[Install]
+WantedBy=multi-user.target

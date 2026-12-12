@@ -1,0 +1,7 @@
+2000-01-01T00:00:00Z [HAL-WIFI] wlctl -i wl0 ampdu 0
+2000-01-01T00:00:01Z [HAL-WIFI] wlctl -i wl0 ampdu 1
+2000-01-01T00:00:02Z [DHCLIENT6_DATA] still stopped by OSM_WAN
+2000-01-01T00:00:03Z [RDISC6] timeout waiting for RA
+2000-01-01T00:00:04Z [OSM-WAN] start stateless DHCP6 Client
+2000-01-01T00:00:05Z [DHCLIENT6_DATA] ParseReceivedIAPD(1): new ipv6 IAPD received
+2000-01-01T00:00:06Z [RADV] handle_send_ra(1): send router 300
